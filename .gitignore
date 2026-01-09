@@ -1,0 +1,20 @@
+# ===== Compiled binaries =====
+*.exe
+*.out
+*.o
+*.obj
+
+# ===== Runtime-generated data files =====
+*.txt
+*.csv
+*.log
+
+# ===== OS-specific files =====
+.DS_Store
+Thumbs.db
+
+# ===== Editor / IDE settings =====
+.vscode/
+.idea/
+*.swp
+*.tmp
