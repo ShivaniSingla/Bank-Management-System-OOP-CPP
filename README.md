@@ -13,6 +13,16 @@ A basic console-based Bank Management System built using C++ to practice Object-
   - View account balance
 - Data persistence using text files
 
+## Project Structure
+<pre>
+Bank-Management-System-OOP-CPP/
+├── src/
+│   └── main.cpp
+├── data/       
+├── README.md
+├── .gitignore
+</pre>
+
 ## OOP Concepts Used
 - Classes and Objects
 - Inheritance
